@@ -1,0 +1,100 @@
+{
+  "basics": {
+    "name": "Alex Chen",
+    "label": "Product Designer & Frontend Developer",
+    "image": "",
+    "bio": "I craft thoughtful digital experiences at the intersection of design and code. With 6+ years of experience, I help startups and brands bring their visions to life through clean interfaces, smooth interactions, and scalable design systems. Currently based in Shanghai, open to remote collaborations worldwide.",
+    "location": "Shanghai, China"
+  },
+  "skills": [
+    "UI/UX Design",
+    "React & Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Figma",
+    "Design Systems",
+    "Framer Motion",
+    "Node.js",
+    "PostgreSQL",
+    "Git & GitHub"
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "TechCorp Inc.",
+      "position": "Senior Product Designer",
+      "startDate": "2022-03",
+      "endDate": "",
+      "current": true,
+      "description": "Lead design for the core SaaS platform. Established the design system, improved UX workflow, and mentored junior designers."
+    },
+    {
+      "id": "exp-2",
+      "company": "StartupXYZ",
+      "position": "Product Designer",
+      "startDate": "2020-01",
+      "endDate": "2022-02",
+      "current": false,
+      "description": "Designed and shipped the MVP mobile app. Conducted user research and usability testing. Collaborated closely with engineering."
+    },
+    {
+      "id": "exp-3",
+      "company": "DesignLab Agency",
+      "position": "Junior Designer",
+      "startDate": "2018-06",
+      "endDate": "2019-12",
+      "current": false,
+      "description": "Created UI mockups, prototypes, and visual assets for client projects across fintech, healthcare, and e-commerce."
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "school": "Shanghai University",
+      "degree": "B.A. in Digital Media Design",
+      "startDate": "2014-09",
+      "endDate": "2018-06",
+      "description": "Focused on interaction design, visual communication, and frontend development."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Design System Starter",
+      "summary": "Open-source component library with 50+ accessible components",
+      "description": "Built with React, TypeScript, and Tailwind CSS. Features theming, dark mode, and comprehensive Storybook documentation. Used by 200+ developers.",
+      "image": "",
+      "videoUrl": "",
+      "projectUrl": "https://github.com",
+      "tags": ["React", "TypeScript", "Tailwind CSS", "Storybook"]
+    },
+    {
+      "id": "proj-2",
+      "title": "TaskFlow App",
+      "summary": "Project management tool with real-time collaboration",
+      "description": "A modern project management application featuring Kanban boards, timeline views, team chat, and integrations with Slack and GitHub.",
+      "image": "",
+      "videoUrl": "",
+      "projectUrl": "https://github.com",
+      "tags": ["Next.js", "Supabase", "WebSocket", "DnD Kit"]
+    },
+    {
+      "id": "proj-3",
+      "title": "Portfolio Template",
+      "summary": "Minimal portfolio template for designers",
+      "description": "Clean, responsive portfolio with CMS integration, dark mode, and smooth page transitions. Optimized for performance and accessibility.",
+      "image": "",
+      "videoUrl": "",
+      "projectUrl": "https://github.com",
+      "tags": ["Next.js", "MDX", "Framer Motion", "Vercel"]
+    }
+  ],
+  "contact": {
+    "email": "alex@example.com",
+    "github": "https://github.com/alexchen",
+    "linkedin": "https://linkedin.com/in/alexchen",
+    "twitter": "",
+    "dribbble": "",
+    "website": "https://alexchen.design"
+  }
+}

@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #171717;
+    --muted: #737373;
+    --border: #e5e5e5;
+    --accent: #4f46e5;
+    --accent-light: #eef2ff;
+    --card: #fafafa;
+    --surface: #f5f5f5;
+  }
+
+  .dark {
+    --background: #0a0a0a;
+    --foreground: #f5f5f5;
+    --muted: #a3a3a3;
+    --border: #262626;
+    --accent: #818cf8;
+    --accent-light: #1e1b4b;
+    --card: #171717;
+    --surface: #141414;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: var(--foreground);
+    background: var(--background);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: white;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-4xl px-6 py-24 sm:px-8;
+  }
+
+  .section-title {
+    @apply mb-12 text-sm font-medium uppercase tracking-[0.2em];
+    color: var(--muted);
+  }
+
+  .prose-custom h1,
+  .prose-custom h2,
+  .prose-custom h3 {
+    @apply font-semibold mt-6 mb-3;
+    color: var(--foreground);
+  }
+
+  .prose-custom h1 { @apply text-2xl; }
+  .prose-custom h2 { @apply text-xl; }
+  .prose-custom h3 { @apply text-lg; }
+  .prose-custom p { @apply my-3 leading-relaxed; color: var(--muted); }
+  .prose-custom ul { @apply list-disc pl-5 my-3 space-y-1; }
+  .prose-custom li { @apply leading-relaxed; color: var(--muted); }
+  .prose-custom a { color: var(--accent); @apply underline; }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
